@@ -1,45 +1,57 @@
-case,scenario,input,multiplier_to_hit_500k,value_at_threshold
-c1,base,paid lead capacity (x base),2.21,
-c1,down,paid lead capacity (x base),not reachable in range,
-c1,base,cost per lead (x base),0.67,69.17
-c1,down,cost per lead (x base),not reachable in range,
-c1,base,monthly price (x base),1.15,185.66
-c1,down,monthly price (x base),not reachable in range,
-c1,base,monthly churn (x base),not reachable in range,
-c1,down,monthly churn (x base),not reachable in range,
-c1,base,customers per partner a month (x base),2.16,2.16
-c1,down,customers per partner a month (x base),not reachable in range,
-c1,base,ops minutes per customer a month after first 20 (x base) to fit 520 h,not reachable in range,
-c2,base,paid lead capacity (x base),not reachable in range,
-c2,down,paid lead capacity (x base),not reachable in range,
-c2,base,cost per lead (x base),not reachable in range,
-c2,down,cost per lead (x base),not reachable in range,
-c2,base,monthly price (x base),1.51,377.09
-c2,down,monthly price (x base),not reachable in range,
-c2,base,monthly churn (x base),not reachable in range,
-c2,down,monthly churn (x base),not reachable in range,
-c2,base,customers per partner a month (x base),6.22,4.67
-c2,down,customers per partner a month (x base),not reachable in range,
-c2,base,ops minutes per customer a month after first 20 (x base) to fit 520 h,not reachable in range,
-c4,base,paid lead capacity (x base),1.74,
-c4,down,paid lead capacity (x base),not reachable in range,
-c4,base,cost per lead (x base),0.13,9.43
-c4,down,cost per lead (x base),not reachable in range,
-c4,base,monthly price (x base),1.67,98.41
-c4,down,monthly price (x base),not reachable in range,
-c4,base,monthly churn (x base),not reachable in range,
-c4,down,monthly churn (x base),not reachable in range,
-c4,base,customers per partner a month (x base),4.33,3.24
-c4,down,customers per partner a month (x base),not reachable in range,
-c4,base,ops minutes per customer a month after first 20 (x base) to fit 520 h,not reachable in range,
-c1c4,base,paid lead capacity (x base),0.31,
-c1c4,down,paid lead capacity (x base),not reachable in range,
-c1c4,base,cost per lead (x base),1.87,192.92
-c1c4,down,cost per lead (x base),not reachable in range,
-c1c4,base,monthly price (x base),0.46,73.43
-c1c4,down,monthly price (x base),5.7,564.59
-c1c4,base,monthly churn (x base),not reachable in range,
-c1c4,down,monthly churn (x base),not reachable in range,
-c1c4,base,customers per partner a month (x base),not reachable in range,
-c1c4,down,customers per partner a month (x base),not reachable in range,
-c1c4,base,ops minutes per customer a month after first 20 (x base) to fit 520 h,not reachable in range,
+case,scenario,input,multiplier_to_hit_500k,base_to_threshold
+c1,down,paid lead capacity a month,not reachable in range,
+c1,base,paid lead capacity a month,1.929,C1: 80 -> 154.3
+c1,down,cost per paid lead (CAC moves with it),not reachable in range,
+c1,base,cost per paid lead (CAC moves with it),0.746,C1: 103 -> 76.83
+c1,down,monthly price,not reachable in range,
+c1,base,monthly price,1.128,C1: 161 -> 181.5
+c1,down,monthly churn,not reachable in range,
+c1,base,monthly churn,not reachable in range,
+c1,down,customers per partner a month,not reachable in range,
+c1,base,customers per partner a month,2.042,C1: 1 -> 2.042
+c1,down,cold email lead rate per contact,28.61,C1: 0.0034 -> 0.09727
+c1,base,cold email lead rate per contact,1.401,C1: 0.005 -> 0.007006
+c1,down,"ops minutes per customer-month (after first 20) to fit 520 h, demand mode","not reachable: fixed, build and onboarding hours alone exceed 520",
+c1,base,"ops minutes per customer-month (after first 20) to fit 520 h, demand mode",0.157,C1: 5 -> 0.783
+c2,down,paid lead capacity a month,not reachable in range,
+c2,base,paid lead capacity a month,not reachable in range,
+c2,down,cost per paid lead (CAC moves with it),not reachable in range,
+c2,base,cost per paid lead (CAC moves with it),not reachable in range,
+c2,down,monthly price,not reachable in range,
+c2,base,monthly price,1.494,C2: 249 -> 372
+c2,down,monthly churn,not reachable in range,
+c2,base,monthly churn,not reachable in range,
+c2,down,customers per partner a month,not reachable in range,
+c2,base,customers per partner a month,6.138,C2: 0.75 -> 4.604
+c2,down,cold email lead rate per contact,not reachable in range,
+c2,base,cold email lead rate per contact,3.141,C2: 0.005 -> 0.01571
+c2,down,"ops minutes per customer-month (after first 20) to fit 520 h, demand mode","not reachable: fixed, build and onboarding hours alone exceed 520",
+c2,base,"ops minutes per customer-month (after first 20) to fit 520 h, demand mode",0.472,C2: 9 -> 4.251
+c4,down,paid lead capacity a month,not reachable in range,
+c4,base,paid lead capacity a month,1.622,C4: 60 -> 97.34
+c4,down,cost per paid lead (CAC moves with it),not reachable in range,
+c4,base,cost per paid lead (CAC moves with it),0.129,C4: 75 -> 9.664
+c4,down,monthly price,not reachable in range,
+c4,base,monthly price,1.525,C4: 59 -> 89.96
+c4,down,monthly churn,not reachable in range,
+c4,base,monthly churn,not reachable in range,
+c4,down,customers per partner a month,not reachable in range,
+c4,base,customers per partner a month,4.008,C4: 0.75 -> 3.006
+c4,down,cold email lead rate per contact,not reachable in range,
+c4,base,cold email lead rate per contact,2.603,C4: 0.005 -> 0.01302
+c4,down,"ops minutes per customer-month (after first 20) to fit 520 h, demand mode","not reachable: fixed, build and onboarding hours alone exceed 520",
+c4,base,"ops minutes per customer-month (after first 20) to fit 520 h, demand mode","not reachable: fixed, build and onboarding hours alone exceed 520",
+c1c4,down,paid lead capacity a month,not reachable in range,
+c1c4,base,paid lead capacity a month,0.331,C1: 80 -> 26.46; C4: 60 -> 19.85
+c1c4,down,cost per paid lead (CAC moves with it),not reachable in range,
+c1c4,base,cost per paid lead (CAC moves with it),1.756,C1: 103 -> 180.9; C4: 75 -> 131.7
+c1c4,down,monthly price,5.644,C1: 99 -> 558.8; C4: 39 -> 220.1
+c1c4,base,monthly price,0.475,C1: 161 -> 76.54; C4: 59 -> 28.05
+c1c4,down,monthly churn,not reachable in range,
+c1c4,base,monthly churn,not reachable in range,
+c1c4,down,customers per partner a month,not reachable in range,
+c1c4,base,customers per partner a month,not reachable in range,
+c1c4,down,cold email lead rate per contact,14.012,C1: 0.0034 -> 0.04764; C4: 0.0034 -> 0.04764
+c1c4,base,cold email lead rate per contact,0.316,C1: 0.005 -> 0.00158; C4: 0.005 -> 0.00158
+c1c4,down,"ops minutes per customer-month (after first 20) to fit 520 h, demand mode","not reachable: fixed, build and onboarding hours alone exceed 520",
+c1c4,base,"ops minutes per customer-month (after first 20) to fit 520 h, demand mode","not reachable: fixed, build and onboarding hours alone exceed 520",
