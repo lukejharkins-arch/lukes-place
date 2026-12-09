@@ -1,0 +1,49 @@
+case,scenario,structure,cum_revenue_to_nov28,month_500k_reached,revenue_dec27_nov28,active_customers_nov28,active_customers_nov27,paid_ads_to_jun27,paid_ads_to_nov27,cash_collected_net,operating_profit,founder_hours
+c1,base,V0 monthly (as modelled),401646.0,not reached,383586.0,332.6,23.5,150.0,3880.0,391088.0,283390.0,721.5
+c1,down,V0 monthly (as modelled),16181.0,not reached,14763.0,24.3,3.5,0.0,0.0,15713.0,8719.0,357.2
+c1,base,"V1 annual prepay 50% take-up, 2 months free",651055.0,2028-09,594562.0,467.3,91.7,2198.0,29251.0,835160.0,471313.0,946.0
+c1,down,"V1 annual prepay 50% take-up, 2 months free",17087.0,not reached,15755.0,31.4,3.6,0.0,0.0,26368.0,4828.0,372.4
+c1,base,"V2 higher setup (C1 $499, C4 $797, C2 $799), close x0.85",516660.0,2028-11,488512.0,318.8,27.3,463.0,7033.0,503892.0,383033.0,745.2
+c1,down,"V2 higher setup (C1 $499, C4 $797, C2 $799), close x0.85",33040.0,not reached,30231.0,29.3,3.0,0.0,0.0,32252.0,18499.0,372.7
+c1,base,"V3 three tiers (ARPA x1.22 C1, x1.25 C4, x1.15 C2), close x1.05",581796.0,2028-11,555010.0,383.0,31.7,351.0,6358.0,566507.0,441602.0,788.7
+c1,down,"V3 three tiers (ARPA x1.22 C1, x1.25 C4, x1.15 C2), close x1.05",21208.0,not reached,19390.0,27.5,3.7,0.0,0.0,20607.0,11542.0,364.7
+c1,base,"V4 partner and reseller led (2x partners, 1.5x yield, start 2 months earlier)",696324.0,2028-09,663270.0,535.2,50.2,150.0,6874.0,677955.0,514706.0,948.4
+c1,down,"V4 partner and reseller led (2x partners, 1.5x yield, start 2 months earlier)",32667.0,not reached,31091.0,54.7,4.7,0.0,0.0,31723.0,17531.0,417.4
+c1,base,V5 combined: tiers + annual prepay 50% + partners,1161936.0,2028-06,1047799.0,695.0,153.3,3892.0,40981.0,1506699.0,903988.0,1198.9
+c1,down,V5 combined: tiers + annual prepay 50% + partners,54730.0,not reached,52842.0,94.1,5.1,0.0,0.0,88945.0,13843.0,484.7
+c2,base,V0 monthly (as modelled),253725.0,not reached,236281.0,129.4,14.3,0.0,1253.0,247215.0,136215.0,604.0
+c2,down,V0 monthly (as modelled),28096.0,not reached,26116.0,18.8,3.2,0.0,0.0,27327.0,7152.0,357.9
+c2,base,"V1 annual prepay 50% take-up, 2 months free",428026.0,not reached,391976.0,196.4,39.4,478.0,13735.0,551085.0,217921.0,792.4
+c2,down,"V1 annual prepay 50% take-up, 2 months free",28144.0,not reached,26270.0,21.1,3.4,0.0,0.0,39881.0,5233.0,361.5
+c2,base,"V2 higher setup (C1 $499, C4 $797, C2 $799), close x0.85",394935.0,not reached,365429.0,142.0,18.3,0.0,4736.0,385402.0,242846.0,667.2
+c2,down,"V2 higher setup (C1 $499, C4 $797, C2 $799), close x0.85",47988.0,not reached,43786.0,20.0,2.8,0.0,0.0,46858.0,24125.0,368.4
+c2,base,"V3 three tiers (ARPA x1.22 C1, x1.25 C4, x1.15 C2), close x1.05",352010.0,not reached,330606.0,153.2,16.4,0.0,2318.0,342958.0,206407.0,661.5
+c2,down,"V3 three tiers (ARPA x1.22 C1, x1.25 C4, x1.15 C2), close x1.05",33263.0,not reached,30884.0,19.2,3.4,0.0,0.0,32359.0,11422.0,359.4
+c2,base,"V4 partner and reseller led (2x partners, 1.5x yield, start 2 months earlier)",417110.0,not reached,393994.0,209.1,21.2,0.0,1739.0,406402.0,226426.0,768.9
+c2,down,"V4 partner and reseller led (2x partners, 1.5x yield, start 2 months earlier)",41999.0,not reached,39977.0,31.4,3.5,0.0,0.0,40850.0,9874.0,400.1
+c2,base,V5 combined: tiers + annual prepay 50% + partners,680529.0,2028-09,625246.0,284.9,55.7,801.0,16784.0,892530.0,385060.0,969.9
+c2,down,V5 combined: tiers + annual prepay 50% + partners,55796.0,not reached,53494.0,42.1,3.8,0.0,0.0,83609.0,11530.0,434.0
+c4,base,V0 monthly (as modelled),359273.0,not reached,310866.0,310.8,59.6,1426.0,13190.0,350652.0,265905.0,807.3
+c4,down,V0 monthly (as modelled),14339.0,not reached,12137.0,20.5,3.9,0.0,0.0,13978.0,7683.0,326.6
+c4,base,"V1 annual prepay 50% take-up, 2 months free",418811.0,not reached,333505.0,366.9,106.5,3697.0,24595.0,468794.0,309211.0,906.9
+c4,down,"V1 annual prepay 50% take-up, 2 months free",15910.0,not reached,13743.0,25.7,4.1,0.0,0.0,18667.0,7239.0,336.5
+c4,base,"V2 higher setup (C1 $499, C4 $797, C2 $799), close x0.85",450056.0,not reached,361348.0,290.0,78.2,2844.0,21421.0,439769.0,347171.0,815.1
+c4,down,"V2 higher setup (C1 $499, C4 $797, C2 $799), close x0.85",44965.0,not reached,41256.0,38.9,3.3,0.0,0.0,44008.0,25654.0,368.1
+c4,base,"V3 three tiers (ARPA x1.22 C1, x1.25 C4, x1.15 C2), close x1.05",444567.0,not reached,375426.0,339.9,80.6,1972.0,17502.0,433770.0,342570.0,858.5
+c4,down,"V3 three tiers (ARPA x1.22 C1, x1.25 C4, x1.15 C2), close x1.05",17560.0,not reached,15062.0,23.5,4.1,0.0,0.0,17118.0,9501.0,334.1
+c4,base,"V4 partner and reseller led (2x partners, 1.5x yield, start 2 months earlier)",497693.0,not reached,430619.0,435.7,84.6,1426.0,15909.0,485774.0,385987.0,982.9
+c4,down,"V4 partner and reseller led (2x partners, 1.5x yield, start 2 months earlier)",32688.0,not reached,30131.0,52.3,4.8,0.0,0.0,31885.0,17850.0,403.9
+c4,base,V5 combined: tiers + annual prepay 50% + partners,652892.0,2028-09,529965.0,525.6,143.1,5999.0,28499.0,745393.0,516512.0,1125.2
+c4,down,V5 combined: tiers + annual prepay 50% + partners,51235.0,not reached,48407.0,85.3,5.2,0.0,0.0,63508.0,23540.0,460.7
+c1c4,base,V0 monthly (as modelled),809543.0,2028-08,755851.0,638.9,70.2,2109.0,14920.0,788858.0,596393.0,1298.3
+c1c4,down,V0 monthly (as modelled),36060.0,not reached,32438.0,56.2,7.4,0.0,0.0,35107.0,19771.0,515.3
+c1c4,base,"V1 annual prepay 50% take-up, 2 months free",1161863.0,2028-05,1000541.0,854.7,221.0,8050.0,64003.0,1412968.0,863173.0,1695.0
+c1c4,down,"V1 annual prepay 50% take-up, 2 months free",48771.0,not reached,45277.0,87.0,7.7,0.0,0.0,63627.0,19836.0,575.4
+c1c4,base,"V2 higher setup (C1 $499, C4 $797, C2 $799), close x0.85",1047627.0,2028-06,948012.0,618.6,94.9,3630.0,30461.0,1022277.0,803198.0,1364.1
+c1c4,down,"V2 higher setup (C1 $499, C4 $797, C2 $799), close x0.85",119307.0,not reached,112565.0,105.4,6.5,0.0,383.0,116672.0,66639.0,630.7
+c1c4,base,"V3 three tiers (ARPA x1.22 C1, x1.25 C4, x1.15 C2), close x1.05",1120530.0,2028-06,1039305.0,727.4,97.4,2808.0,23798.0,1091770.0,873172.0,1436.5
+c1c4,down,"V3 three tiers (ARPA x1.22 C1, x1.25 C4, x1.15 C2), close x1.05",50007.0,not reached,45691.0,71.0,7.8,0.0,0.0,48704.0,27740.0,544.4
+c1c4,base,"V4 partner and reseller led (2x partners, 1.5x yield, start 2 months earlier)",1242306.0,2028-06,1158156.0,969.4,120.5,2109.0,22423.0,1210587.0,948202.0,1716.1
+c1c4,down,"V4 partner and reseller led (2x partners, 1.5x yield, start 2 months earlier)",77543.0,not reached,73411.0,129.7,9.5,0.0,0.0,75510.0,42535.0,672.4
+c1c4,base,V5 combined: tiers + annual prepay 50% + partners,1906260.0,2028-02,1638219.0,1240.0,319.3,13635.0,77335.0,2354401.0,1505494.0,2173.3
+c1c4,down,V5 combined: tiers + annual prepay 50% + partners,133029.0,not reached,128222.0,223.8,10.5,0.0,545.0,186287.0,49605.0,847.3

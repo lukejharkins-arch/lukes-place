@@ -1,0 +1,45 @@
+case,scenario,input,multiplier_to_hit_500k,value_at_threshold
+c1,base,paid lead capacity (x base),2.21,
+c1,down,paid lead capacity (x base),not reachable in range,
+c1,base,cost per lead (x base),0.67,69.17
+c1,down,cost per lead (x base),not reachable in range,
+c1,base,monthly price (x base),1.15,185.66
+c1,down,monthly price (x base),not reachable in range,
+c1,base,monthly churn (x base),not reachable in range,
+c1,down,monthly churn (x base),not reachable in range,
+c1,base,customers per partner a month (x base),2.16,2.16
+c1,down,customers per partner a month (x base),not reachable in range,
+c1,base,ops minutes per customer a month after first 20 (x base) to fit 520 h,not reachable in range,
+c2,base,paid lead capacity (x base),not reachable in range,
+c2,down,paid lead capacity (x base),not reachable in range,
+c2,base,cost per lead (x base),not reachable in range,
+c2,down,cost per lead (x base),not reachable in range,
+c2,base,monthly price (x base),1.51,377.09
+c2,down,monthly price (x base),not reachable in range,
+c2,base,monthly churn (x base),not reachable in range,
+c2,down,monthly churn (x base),not reachable in range,
+c2,base,customers per partner a month (x base),6.22,4.67
+c2,down,customers per partner a month (x base),not reachable in range,
+c2,base,ops minutes per customer a month after first 20 (x base) to fit 520 h,not reachable in range,
+c4,base,paid lead capacity (x base),1.74,
+c4,down,paid lead capacity (x base),not reachable in range,
+c4,base,cost per lead (x base),0.13,9.43
+c4,down,cost per lead (x base),not reachable in range,
+c4,base,monthly price (x base),1.67,98.41
+c4,down,monthly price (x base),not reachable in range,
+c4,base,monthly churn (x base),not reachable in range,
+c4,down,monthly churn (x base),not reachable in range,
+c4,base,customers per partner a month (x base),4.33,3.24
+c4,down,customers per partner a month (x base),not reachable in range,
+c4,base,ops minutes per customer a month after first 20 (x base) to fit 520 h,not reachable in range,
+c1c4,base,paid lead capacity (x base),0.31,
+c1c4,down,paid lead capacity (x base),not reachable in range,
+c1c4,base,cost per lead (x base),1.87,192.92
+c1c4,down,cost per lead (x base),not reachable in range,
+c1c4,base,monthly price (x base),0.46,73.43
+c1c4,down,monthly price (x base),5.7,564.59
+c1c4,base,monthly churn (x base),not reachable in range,
+c1c4,down,monthly churn (x base),not reachable in range,
+c1c4,base,customers per partner a month (x base),not reachable in range,
+c1c4,down,customers per partner a month (x base),not reachable in range,
+c1c4,base,ops minutes per customer a month after first 20 (x base) to fit 520 h,not reachable in range,
