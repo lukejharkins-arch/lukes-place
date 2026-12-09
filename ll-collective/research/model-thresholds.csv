@@ -11,8 +11,8 @@ c1,down,customers per partner a month,not reachable in range,
 c1,base,customers per partner a month,2.042,C1: 1 -> 2.042
 c1,down,cold email lead rate per contact,28.61,C1: 0.0034 -> 0.09727
 c1,base,cold email lead rate per contact,1.401,C1: 0.005 -> 0.007006
-c1,down,"ops minutes per customer-month (after first 20) to fit 520 h, demand mode","not reachable: fixed, build and onboarding hours alone exceed 520",
-c1,base,"ops minutes per customer-month (after first 20) to fit 520 h, demand mode",0.157,C1: 5 -> 0.783
+c1,down,"all customer-facing founder minutes (onboarding, ops, lead review) to fit 520 h at the modelled demand",fits 520 h even at 5x base minutes (demand is too low to bind),
+c1,base,"all customer-facing founder minutes (onboarding, ops, lead review) to fit 520 h at the modelled demand",0.593,C1: 5 -> 2.963 (ops min); C1: 10 -> 5.925 (onboarding min)
 c2,down,paid lead capacity a month,not reachable in range,
 c2,base,paid lead capacity a month,not reachable in range,
 c2,down,cost per paid lead (CAC moves with it),not reachable in range,
@@ -25,8 +25,8 @@ c2,down,customers per partner a month,not reachable in range,
 c2,base,customers per partner a month,6.138,C2: 0.75 -> 4.604
 c2,down,cold email lead rate per contact,not reachable in range,
 c2,base,cold email lead rate per contact,3.141,C2: 0.005 -> 0.01571
-c2,down,"ops minutes per customer-month (after first 20) to fit 520 h, demand mode","not reachable: fixed, build and onboarding hours alone exceed 520",
-c2,base,"ops minutes per customer-month (after first 20) to fit 520 h, demand mode",0.472,C2: 9 -> 4.251
+c2,down,"all customer-facing founder minutes (onboarding, ops, lead review) to fit 520 h at the modelled demand",3.985,C2: 15 -> 59.78 (ops min); C2: 45 -> 179.3 (onboarding min)
+c2,base,"all customer-facing founder minutes (onboarding, ops, lead review) to fit 520 h at the modelled demand",0.826,C2: 9 -> 7.436 (ops min); C2: 30 -> 24.79 (onboarding min)
 c4,down,paid lead capacity a month,not reachable in range,
 c4,base,paid lead capacity a month,1.622,C4: 60 -> 97.34
 c4,down,cost per paid lead (CAC moves with it),not reachable in range,
@@ -39,8 +39,8 @@ c4,down,customers per partner a month,not reachable in range,
 c4,base,customers per partner a month,4.008,C4: 0.75 -> 3.006
 c4,down,cold email lead rate per contact,not reachable in range,
 c4,base,cold email lead rate per contact,2.603,C4: 0.005 -> 0.01302
-c4,down,"ops minutes per customer-month (after first 20) to fit 520 h, demand mode","not reachable: fixed, build and onboarding hours alone exceed 520",
-c4,base,"ops minutes per customer-month (after first 20) to fit 520 h, demand mode","not reachable: fixed, build and onboarding hours alone exceed 520",
+c4,down,"all customer-facing founder minutes (onboarding, ops, lead review) to fit 520 h at the modelled demand",4.961,C4: 8 -> 39.69 (ops min); C4: 45 -> 223.3 (onboarding min)
+c4,base,"all customer-facing founder minutes (onboarding, ops, lead review) to fit 520 h at the modelled demand",0.509,C4: 4 -> 2.035 (ops min); C4: 30 -> 15.27 (onboarding min)
 c1c4,down,paid lead capacity a month,not reachable in range,
 c1c4,base,paid lead capacity a month,0.331,C1: 80 -> 26.46; C4: 60 -> 19.85
 c1c4,down,cost per paid lead (CAC moves with it),not reachable in range,
@@ -48,10 +48,10 @@ c1c4,base,cost per paid lead (CAC moves with it),1.756,C1: 103 -> 180.9; C4: 75 
 c1c4,down,monthly price,5.644,C1: 99 -> 558.8; C4: 39 -> 220.1
 c1c4,base,monthly price,0.475,C1: 161 -> 76.54; C4: 59 -> 28.05
 c1c4,down,monthly churn,not reachable in range,
-c1c4,base,monthly churn,not reachable in range,
+c1c4,base,monthly churn,already above target across the range,
 c1c4,down,customers per partner a month,not reachable in range,
-c1c4,base,customers per partner a month,not reachable in range,
+c1c4,base,customers per partner a month,already above target across the range,
 c1c4,down,cold email lead rate per contact,14.012,C1: 0.0034 -> 0.04764; C4: 0.0034 -> 0.04764
 c1c4,base,cold email lead rate per contact,0.316,C1: 0.005 -> 0.00158; C4: 0.005 -> 0.00158
-c1c4,down,"ops minutes per customer-month (after first 20) to fit 520 h, demand mode","not reachable: fixed, build and onboarding hours alone exceed 520",
-c1c4,base,"ops minutes per customer-month (after first 20) to fit 520 h, demand mode","not reachable: fixed, build and onboarding hours alone exceed 520",
+c1c4,down,"all customer-facing founder minutes (onboarding, ops, lead review) to fit 520 h at the modelled demand",1.201,C1: 9 -> 10.81; C4: 8 -> 9.612 (ops min); C1: 20 -> 24.03; C4: 45 -> 54.07 (onboarding min)
+c1c4,base,"all customer-facing founder minutes (onboarding, ops, lead review) to fit 520 h at the modelled demand",0.107,C1: 5 -> 0.5369; C4: 4 -> 0.4295 (ops min); C1: 10 -> 1.074; C4: 30 -> 3.221 (onboarding min)

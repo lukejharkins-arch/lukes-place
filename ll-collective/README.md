@@ -4,9 +4,9 @@ Run by Harbour, the Boss, in Claude Code. Founders: Luke and Lisa.
 
 ## Resume point (update every session)
 
-**9 Dec 2026.** Phase 1 complete (research 01 to 03). Shortlist: C1 AML/CTF SaaS for real estate agents (leader), C2 allied health voice receptionist, C4 NDIS and aged care audit subscription, C5 aged care matching (pending legal yes/no). Phase 2 running: unit economics (04), independent challenge (05), buyer demand verification (06). Research network environment created with regulator and vendor hosts. Meeting slot awaiting yes/no. No spend.
+**9 Dec 2026.** Research complete (01 to 06). Recommendation pack `research/07-recommendation.md` delivered: parallel paid tests E1 (AML Ops pre-sale to independent agencies, about $160) and E2 (clinic receptionist demo line, about $130), decide 1 Feb 2027. Awaiting founder approval of E1, E2, Q1 to Q8 and the meeting slot. No spend.
 
-**Next action:** synthesise 04 to 06 into the recommendation pack (`research/07-recommendation.md`) and put the paid test to the founders.
+**Next action:** on approval, draft copy, buyer lists and landing pages for founder sign-off, then launch 14 Dec 2026.
 
 ## Files
 

@@ -47,6 +47,18 @@ c1,V7 monthly pricing plus automation-mature operations (as V6),demand,up,211536
 c1,V7 monthly pricing plus automation-mature operations (as V6),hours_capped,down,16363.0,not reached,14943.0,1.1,3.5,25.2,0.0,0.0,15890.0,8844.0,255.7
 c1,V7 monthly pricing plus automation-mature operations (as V6),hours_capped,base,412922.0,not reached,392808.0,6.4,25.1,337.6,770.0,4543.0,402063.0,292126.0,377.8
 c1,V7 monthly pricing plus automation-mature operations (as V6),hours_capped,up,1548718.0,2028-02,1247506.0,57.4,272.1,482.3,9888.0,49888.0,1507802.0,1361087.0,539.3
+c1,V8 annual prepay 50% plus automation-mature operations,demand,down,17527.0,not reached,16196.0,1.1,3.6,31.7,0.0,0.0,26764.0,5076.0,262.4
+c1,V8 annual prepay 50% plus automation-mature operations,demand,base,657816.0,2028-09,598883.0,10.5,94.2,469.7,2623.0,30129.0,842841.0,476731.0,432.5
+c1,V8 annual prepay 50% plus automation-mature operations,demand,up,2148928.0,2028-01,1799833.0,92.6,311.6,1014.1,17249.0,57249.0,2661892.0,1845077.0,645.2
+c1,V8 annual prepay 50% plus automation-mature operations,hours_capped,down,17527.0,not reached,16196.0,1.1,3.6,31.7,0.0,0.0,26764.0,5076.0,262.4
+c1,V8 annual prepay 50% plus automation-mature operations,hours_capped,base,657816.0,2028-09,598883.0,10.5,94.2,469.7,2623.0,30129.0,842841.0,476731.0,432.5
+c1,V8 annual prepay 50% plus automation-mature operations,hours_capped,up,1422999.0,2028-01,1073906.0,92.6,311.6,446.2,17249.0,57249.0,1607130.0,1248041.0,537.6
+c1,V9 tiers + annual prepay 50% plus automation-mature operations (no partner uplift),demand,down,25384.0,not reached,23678.0,1.1,3.8,40.8,0.0,0.0,40372.0,7042.0,268.3
+c1,V9 tiers + annual prepay 50% plus automation-mature operations (no partner uplift),demand,base,947004.0,2028-07,835117.0,18.0,141.8,529.1,5144.0,43557.0,1204575.0,737311.0,458.9
+c1,V9 tiers + annual prepay 50% plus automation-mature operations (no partner uplift),demand,up,2694401.0,2027-12,2260290.0,101.0,330.8,1066.0,18058.0,58058.0,3352517.0,2357329.0,661.5
+c1,V9 tiers + annual prepay 50% plus automation-mature operations (no partner uplift),hours_capped,down,25384.0,not reached,23678.0,1.1,3.8,40.8,0.0,0.0,40372.0,7042.0,268.3
+c1,V9 tiers + annual prepay 50% plus automation-mature operations (no partner uplift),hours_capped,base,947004.0,2028-07,835117.0,18.0,141.8,529.1,5144.0,43557.0,1204575.0,737311.0,458.9
+c1,V9 tiers + annual prepay 50% plus automation-mature operations (no partner uplift),hours_capped,up,1688816.0,2027-12,1254705.0,101.0,330.8,427.7,18058.0,58058.0,1919223.0,1510536.0,535.1
 c2,V0 monthly (as modelled),demand,down,28096.0,not reached,26116.0,0.3,3.2,18.8,0.0,0.0,27327.0,7702.0,339.9
 c2,V0 monthly (as modelled),demand,base,258214.0,not reached,239226.0,3.5,16.0,130.5,0.0,1567.0,251586.0,138723.0,564.3
 c2,V0 monthly (as modelled),demand,up,1817210.0,2028-02,1533645.0,37.2,169.4,548.3,6646.0,30646.0,1770990.0,1299891.0,1038.5
@@ -95,6 +107,18 @@ c2,V7 monthly pricing plus automation-mature operations (as V6),demand,up,181721
 c2,V7 monthly pricing plus automation-mature operations (as V6),hours_capped,down,28096.0,not reached,26116.0,0.3,3.2,18.8,0.0,0.0,27327.0,7702.0,236.7
 c2,V7 monthly pricing plus automation-mature operations (as V6),hours_capped,base,258214.0,not reached,239226.0,3.5,16.0,130.5,0.0,1567.0,251586.0,138723.0,301.5
 c2,V7 monthly pricing plus automation-mature operations (as V6),hours_capped,up,1817210.0,2028-02,1533645.0,37.2,169.4,548.3,6646.0,30646.0,1770990.0,1299891.0,475.5
+c2,V8 annual prepay 50% plus automation-mature operations,demand,down,28144.0,not reached,26270.0,0.3,3.4,21.1,0.0,0.0,39881.0,5783.0,237.7
+c2,V8 annual prepay 50% plus automation-mature operations,demand,base,432701.0,not reached,394527.0,4.3,40.5,197.2,478.0,14204.0,556126.0,220397.0,329.4
+c2,V8 annual prepay 50% plus automation-mature operations,demand,up,1959756.0,2028-01,1593991.0,76.0,209.6,612.6,15455.0,39455.0,2413679.0,1361915.0,502.1
+c2,V8 annual prepay 50% plus automation-mature operations,hours_capped,down,28144.0,not reached,26270.0,0.3,3.4,21.1,0.0,0.0,39881.0,5783.0,237.7
+c2,V8 annual prepay 50% plus automation-mature operations,hours_capped,base,432701.0,not reached,394527.0,4.3,40.5,197.2,478.0,14204.0,556126.0,220397.0,329.4
+c2,V8 annual prepay 50% plus automation-mature operations,hours_capped,up,1959756.0,2028-01,1593991.0,76.0,209.6,612.6,15455.0,39455.0,2413679.0,1361915.0,502.1
+c2,V9 tiers + annual prepay 50% plus automation-mature operations (no partner uplift),demand,down,37162.0,not reached,34909.0,0.3,3.5,24.8,0.0,6.0,52975.0,9237.0,251.2
+c2,V9 tiers + annual prepay 50% plus automation-mature operations (no partner uplift),demand,base,536999.0,2028-11,484825.0,4.9,50.3,210.9,801.0,16987.0,691209.0,304201.0,335.0
+c2,V9 tiers + annual prepay 50% plus automation-mature operations (no partner uplift),demand,up,2312349.0,2027-12,1884622.0,80.9,220.7,641.2,15748.0,39748.0,2859266.0,1673522.0,511.2
+c2,V9 tiers + annual prepay 50% plus automation-mature operations (no partner uplift),hours_capped,down,37162.0,not reached,34909.0,0.3,3.5,24.8,0.0,6.0,52975.0,9237.0,251.2
+c2,V9 tiers + annual prepay 50% plus automation-mature operations (no partner uplift),hours_capped,base,536999.0,2028-11,484825.0,4.9,50.3,210.9,801.0,16987.0,691209.0,304201.0,335.0
+c2,V9 tiers + annual prepay 50% plus automation-mature operations (no partner uplift),hours_capped,up,2312349.0,2027-12,1884622.0,80.9,220.7,641.2,15748.0,39748.0,2859266.0,1673522.0,511.2
 c4,V0 monthly (as modelled),demand,down,15662.0,not reached,13462.0,1.6,3.9,23.1,0.0,0.0,15270.0,8429.0,316.3
 c4,V0 monthly (as modelled),demand,base,372741.0,not reached,316491.0,13.8,67.9,317.8,2510.0,15394.0,363767.0,276236.0,731.1
 c4,V0 monthly (as modelled),demand,up,1272470.0,2028-03,971125.0,84.6,241.7,745.5,12449.0,36449.0,1242289.0,1101048.0,890.9
@@ -143,6 +167,18 @@ c4,V7 monthly pricing plus automation-mature operations (as V6),demand,up,127247
 c4,V7 monthly pricing plus automation-mature operations (as V6),hours_capped,down,15662.0,not reached,13462.0,1.6,3.9,23.1,0.0,0.0,15270.0,8429.0,235.5
 c4,V7 monthly pricing plus automation-mature operations (as V6),hours_capped,base,372741.0,not reached,316491.0,13.8,67.9,317.8,2510.0,15394.0,363767.0,276236.0,368.8
 c4,V7 monthly pricing plus automation-mature operations (as V6),hours_capped,up,1168413.0,2028-03,867069.0,84.6,241.7,638.2,12449.0,36449.0,1140348.0,1010183.0,528.2
+c4,V8 annual prepay 50% plus automation-mature operations,demand,down,17239.0,not reached,15073.0,1.6,4.1,28.0,0.0,0.0,20195.0,7857.0,238.0
+c4,V8 annual prepay 50% plus automation-mature operations,demand,base,419164.0,not reached,333646.0,17.8,106.8,367.1,3734.0,24653.0,469167.0,309564.0,388.7
+c4,V8 annual prepay 50% plus automation-mature operations,demand,up,1256353.0,2028-03,953930.0,89.9,252.6,785.1,13246.0,37246.0,1394531.0,1081835.0,548.4
+c4,V8 annual prepay 50% plus automation-mature operations,hours_capped,down,17239.0,not reached,15073.0,1.6,4.1,28.0,0.0,0.0,20195.0,7857.0,238.0
+c4,V8 annual prepay 50% plus automation-mature operations,hours_capped,base,419164.0,not reached,333646.0,17.8,106.8,367.1,3734.0,24653.0,469167.0,309564.0,388.7
+c4,V8 annual prepay 50% plus automation-mature operations,hours_capped,up,1103525.0,2028-03,801102.0,89.9,252.6,631.1,13246.0,37246.0,1194841.0,949006.0,531.5
+c4,V9 tiers + annual prepay 50% plus automation-mature operations (no partner uplift),demand,down,22097.0,not reached,19649.0,1.7,4.3,33.6,0.0,0.0,26695.0,9682.0,241.6
+c4,V9 tiers + annual prepay 50% plus automation-mature operations (no partner uplift),demand,base,514431.0,2028-11,403107.0,26.6,127.9,398.0,6027.0,28527.0,583221.0,395930.0,402.1
+c4,V9 tiers + annual prepay 50% plus automation-mature operations (no partner uplift),demand,up,1464562.0,2028-02,1121135.0,96.9,267.6,824.5,13679.0,37679.0,1649479.0,1276663.0,561.0
+c4,V9 tiers + annual prepay 50% plus automation-mature operations (no partner uplift),hours_capped,down,22097.0,not reached,19649.0,1.7,4.3,33.6,0.0,0.0,26695.0,9682.0,241.6
+c4,V9 tiers + annual prepay 50% plus automation-mature operations (no partner uplift),hours_capped,base,514431.0,2028-11,403107.0,26.6,127.9,398.0,6027.0,28527.0,583221.0,395930.0,402.1
+c4,V9 tiers + annual prepay 50% plus automation-mature operations (no partner uplift),hours_capped,up,1240910.0,2028-02,897483.0,96.9,267.6,615.6,13679.0,37679.0,1349163.0,1081054.0,535.8
 c1c4,V0 monthly (as modelled),demand,down,36672.0,not reached,33051.0,2.6,7.4,57.1,0.0,0.0,35704.0,20069.0,498.0
 c1c4,V0 monthly (as modelled),demand,base,781491.0,2028-09,733830.0,12.9,63.5,627.5,1743.0,12837.0,761553.0,573984.0,1112.8
 c1c4,V0 monthly (as modelled),demand,up,3385848.0,2027-11,2801482.0,124.3,499.1,1681.5,20385.0,84385.0,3300410.0,2940193.0,1745.4
@@ -191,3 +227,15 @@ c1c4,V7 monthly pricing plus automation-mature operations (as V6),demand,up,3385
 c1c4,V7 monthly pricing plus automation-mature operations (as V6),hours_capped,down,36672.0,not reached,33051.0,2.6,7.4,57.1,0.0,0.0,35704.0,20069.0,337.8
 c1c4,V7 monthly pricing plus automation-mature operations (as V6),hours_capped,base,670099.0,2028-09,622439.0,12.9,63.5,445.9,1743.0,12837.0,652699.0,505194.0,534.0
 c1c4,V7 monthly pricing plus automation-mature operations (as V6),hours_capped,up,840646.0,2028-03,495869.0,92.0,248.8,238.7,15062.0,45229.0,818572.0,742172.0,536.8
+c1c4,V8 annual prepay 50% plus automation-mature operations,demand,down,49203.0,not reached,45433.0,2.7,8.4,86.8,0.0,474.0,63942.0,20152.0,352.7
+c1c4,V8 annual prepay 50% plus automation-mature operations,demand,base,1112279.0,2028-05,973116.0,23.5,198.5,835.7,5445.0,57436.0,1358627.0,823096.0,652.9
+c1c4,V8 annual prepay 50% plus automation-mature operations,demand,up,3368120.0,2027-10,2741438.0,165.6,549.4,1787.0,28335.0,92335.0,4020051.0,2899881.0,1020.9
+c1c4,V8 annual prepay 50% plus automation-mature operations,hours_capped,down,49203.0,not reached,45433.0,2.7,8.4,86.8,0.0,474.0,63942.0,20152.0,352.7
+c1c4,V8 annual prepay 50% plus automation-mature operations,hours_capped,base,606625.0,2028-09,467461.0,23.5,198.5,297.3,5445.0,57436.0,688774.0,469491.0,523.2
+c1c4,V8 annual prepay 50% plus automation-mature operations,hours_capped,up,910544.0,2028-02,506791.0,157.6,291.4,282.7,26987.0,53195.0,1007322.0,799592.0,553.6
+c1c4,V9 tiers + annual prepay 50% plus automation-mature operations (no partner uplift),demand,down,72624.0,not reached,67494.0,2.8,10.4,117.8,0.0,1225.0,97940.0,28129.0,363.9
+c1c4,V9 tiers + annual prepay 50% plus automation-mature operations (no partner uplift),demand,base,1423745.0,2028-04,1231219.0,27.4,239.4,902.6,7004.0,66106.0,1751265.0,1109461.0,678.6
+c1c4,V9 tiers + annual prepay 50% plus automation-mature operations (no partner uplift),demand,up,4105135.0,2027-10,3361697.0,177.4,580.0,1875.0,29087.0,93087.0,4948778.0,3591472.0,1047.7
+c1c4,V9 tiers + annual prepay 50% plus automation-mature operations (no partner uplift),hours_capped,down,72624.0,not reached,67494.0,2.8,10.4,117.8,0.0,1225.0,97940.0,28129.0,363.9
+c1c4,V9 tiers + annual prepay 50% plus automation-mature operations (no partner uplift),hours_capped,base,755059.0,2028-06,562532.0,27.4,239.4,300.7,7004.0,66106.0,867722.0,612234.0,524.0
+c1c4,V9 tiers + annual prepay 50% plus automation-mature operations (no partner uplift),hours_capped,up,1114726.0,2027-12,641671.0,168.1,296.5,287.6,27553.0,52190.0,1236836.0,997298.0,555.4
